@@ -268,7 +268,6 @@ Icons: ![Open source][] open source, ![Free][] free version or free tier (not op
 
 - [Conduktor MCP Server](https://github.com/conduktor/kafka-mcp) ![Open source][] - Launcher that connects MCP clients to the MCP server running inside Conduktor Console, which is required.
 - [Confluent MCP Server](https://github.com/confluentinc/mcp-confluent) ![Open source][] - MCP server with 50+ tools for Kafka, Flink SQL, Schema Registry, connectors, and Tableflow on Confluent Cloud, Confluent Platform, or self-managed Kafka.
-- [kafka-mcp-server](https://github.com/tuannvm/kafka-mcp-server) ![Open source][] - Go MCP server built on franz-go and mcp-go, with stdio and HTTP transports.
 - [Lenses MCP Server](https://github.com/lensesio/lenses-mcp) ![Open source][] - MCP server that gives AI agents access to Lenses data exploration, transformation, and replication, with OAuth 2.1 authentication.
 - [StreamNative MCP Server](https://github.com/streamnative/streamnative-mcp-server) ![Open source][] - MCP server for StreamNative Cloud, Apache Kafka, and Apache Pulsar, covering admin and client operations.
 
